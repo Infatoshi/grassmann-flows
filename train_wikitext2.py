@@ -156,7 +156,7 @@ class Wikitext2Dataset(Dataset):
         self.tokenizer = tokenizer
 
         # Load wikitext-2
-        dataset = load_dataset("wikitext", "wikitext-2-raw-v1", split=split)
+        dataset = load_dataset("Salesforce/wikitext", "wikitext-2-raw-v1", split=split)
 
         # Concatenate all text and tokenize
         all_text = "\n".join([t for t in dataset["text"] if t.strip()])
